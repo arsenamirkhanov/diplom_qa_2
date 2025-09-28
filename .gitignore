@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+.env/
+
+# PyCharm
+.idea/
+
+# Allure
+allure-results/
+allure-report/
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Логи и временные файлы
+*.log
+*.tmp
